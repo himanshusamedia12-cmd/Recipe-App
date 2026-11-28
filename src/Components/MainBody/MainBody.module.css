@@ -1,0 +1,102 @@
+.MainBody {
+    width: 100%;
+    height: 80%;
+    padding: 75px;
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-evenly;
+    gap: 20px;
+    overflow-x: scroll;
+
+    &::-webkit-scrollbar{
+         width: 0;
+         height: 0;
+    }
+
+     
+}
+
+.RecipeCard {
+    width: 350px;
+    height: 200px;
+    background: rgba(63, 63, 63, 0.2);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    display: flex;
+    overflow: hidden;
+
+}
+
+.RecipeImgContainer {
+
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.RecipeImg {
+    background-color: black;
+    width: 60%;
+    height: 70%;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.RecipeContain {
+
+    width: 70%;
+    height: 100%;
+    padding: 30px 20px 10px 20px;
+    color: white;
+}
+
+.RecipeName {
+    padding-bottom: 20px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.RecipeCatagary {
+    padding-bottom: 10px;
+}
+
+.RecipeDiscription {
+    font-size: 10px;
+    font-weight: 100;
+}
+
+.ViewButtonContaine {
+    width: 100%;
+    margin-top: 15px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.ViewButton {
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 100px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+    &:hover {
+        background-color: rgb(184, 79, 79);
+    }
+
+}
