@@ -5,7 +5,7 @@ const Header = ({RecipeName,setRecipesName, setisINsearch}) =>{
 
     return(<div className={Styles.HeaderContainer}>
 
-       <img className={Styles.Logo} src="/RecipeLogo.png" alt="" />
+       <img className={Styles.Logo} src="RecipeLogo.png" alt="" />
        <div className={Styles.searchContainer}>
            <SearchIcon className={Styles.mySearchIcon}/>
           
